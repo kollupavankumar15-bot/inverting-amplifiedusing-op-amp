@@ -1,0 +1,1 @@
+# inverting-amplifiedusing-op-amp
